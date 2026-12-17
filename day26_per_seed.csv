@@ -1,0 +1,121 @@
+environment,algorithm,seed,T,final_regret,optimal_rate
+Easy,epsilon-greedy,0,1000,33.0,0.928
+Easy,epsilon-greedy,1,1000,30.0,0.936
+Easy,epsilon-greedy,2,1000,41.7,0.898
+Easy,epsilon-greedy,3,1000,43.5,0.897
+Easy,epsilon-greedy,4,1000,57.0,0.838
+Easy,epsilon-greedy,5,1000,35.1,0.929
+Easy,epsilon-greedy,6,1000,30.6,0.932
+Easy,epsilon-greedy,7,1000,30.6,0.93
+Easy,epsilon-greedy,8,1000,26.7,0.938
+Easy,epsilon-greedy,9,1000,25.5,0.947
+Easy,epsilon-greedy,10,1000,57.9,0.851
+Easy,epsilon-greedy,11,1000,34.2,0.928
+Easy,epsilon-greedy,12,1000,28.8,0.935
+Easy,epsilon-greedy,13,1000,45.6,0.903
+Easy,epsilon-greedy,14,1000,37.2,0.919
+Easy,epsilon-greedy,15,1000,29.1,0.935
+Easy,epsilon-greedy,16,1000,30.3,0.934
+Easy,epsilon-greedy,17,1000,22.8,0.948
+Easy,epsilon-greedy,18,1000,30.6,0.932
+Easy,epsilon-greedy,19,1000,27.6,0.938
+Easy,UCB1,0,1000,39.0,0.901
+Easy,UCB1,1,1000,29.7,0.92
+Easy,UCB1,2,1000,40.8,0.894
+Easy,UCB1,3,1000,49.5,0.866
+Easy,UCB1,4,1000,36.0,0.903
+Easy,UCB1,5,1000,31.5,0.923
+Easy,UCB1,6,1000,37.5,0.894
+Easy,UCB1,7,1000,29.4,0.926
+Easy,UCB1,8,1000,46.8,0.874
+Easy,UCB1,9,1000,41.7,0.895
+Easy,UCB1,10,1000,39.3,0.892
+Easy,UCB1,11,1000,40.5,0.902
+Easy,UCB1,12,1000,31.5,0.924
+Easy,UCB1,13,1000,33.9,0.922
+Easy,UCB1,14,1000,38.7,0.906
+Easy,UCB1,15,1000,32.7,0.909
+Easy,UCB1,16,1000,43.2,0.885
+Easy,UCB1,17,1000,39.0,0.898
+Easy,UCB1,18,1000,32.7,0.926
+Easy,UCB1,19,1000,38.7,0.888
+Easy,Thompson Sampling,0,1000,6.3,0.986
+Easy,Thompson Sampling,1,1000,5.1,0.988
+Easy,Thompson Sampling,2,1000,6.6,0.982
+Easy,Thompson Sampling,3,1000,9.0,0.975
+Easy,Thompson Sampling,4,1000,4.8,0.989
+Easy,Thompson Sampling,5,1000,3.3,0.993
+Easy,Thompson Sampling,6,1000,3.9,0.99
+Easy,Thompson Sampling,7,1000,4.5,0.991
+Easy,Thompson Sampling,8,1000,16.8,0.963
+Easy,Thompson Sampling,9,1000,4.2,0.99
+Easy,Thompson Sampling,10,1000,12.3,0.965
+Easy,Thompson Sampling,11,1000,4.8,0.988
+Easy,Thompson Sampling,12,1000,8.1,0.979
+Easy,Thompson Sampling,13,1000,4.5,0.991
+Easy,Thompson Sampling,14,1000,8.1,0.978
+Easy,Thompson Sampling,15,1000,17.7,0.947
+Easy,Thompson Sampling,16,1000,8.4,0.978
+Easy,Thompson Sampling,17,1000,4.2,0.99
+Easy,Thompson Sampling,18,1000,5.1,0.988
+Easy,Thompson Sampling,19,1000,7.5,0.982
+Hard,epsilon-greedy,0,1000,48.7,0.063
+Hard,epsilon-greedy,1,1000,5.5,0.931
+Hard,epsilon-greedy,2,1000,41.2,0.239
+Hard,epsilon-greedy,3,1000,51.1,0.03
+Hard,epsilon-greedy,4,1000,31.15,0.435
+Hard,epsilon-greedy,5,1000,5.85,0.929
+Hard,epsilon-greedy,6,1000,48.3,0.494
+Hard,epsilon-greedy,7,1000,5.3,0.928
+Hard,epsilon-greedy,8,1000,4.6,0.937
+Hard,epsilon-greedy,9,1000,4.25,0.947
+Hard,epsilon-greedy,10,1000,50.2,0.04
+Hard,epsilon-greedy,11,1000,7.15,0.912
+Hard,epsilon-greedy,12,1000,5.5,0.928
+Hard,epsilon-greedy,13,1000,38.5,0.33
+Hard,epsilon-greedy,14,1000,6.6,0.911
+Hard,epsilon-greedy,15,1000,4.95,0.932
+Hard,epsilon-greedy,16,1000,5.45,0.93
+Hard,epsilon-greedy,17,1000,5.35,0.931
+Hard,epsilon-greedy,18,1000,6.4,0.908
+Hard,epsilon-greedy,19,1000,5.0,0.933
+Hard,UCB1,0,1000,32.1,0.543
+Hard,UCB1,1,1000,45.2,0.361
+Hard,UCB1,2,1000,39.2,0.492
+Hard,UCB1,3,1000,32.4,0.523
+Hard,UCB1,4,1000,25.25,0.628
+Hard,UCB1,5,1000,32.0,0.551
+Hard,UCB1,6,1000,42.6,0.373
+Hard,UCB1,7,1000,31.35,0.539
+Hard,UCB1,8,1000,36.1,0.515
+Hard,UCB1,9,1000,27.25,0.584
+Hard,UCB1,10,1000,35.15,0.515
+Hard,UCB1,11,1000,34.7,0.452
+Hard,UCB1,12,1000,35.35,0.496
+Hard,UCB1,13,1000,28.25,0.55
+Hard,UCB1,14,1000,34.4,0.478
+Hard,UCB1,15,1000,41.1,0.416
+Hard,UCB1,16,1000,36.2,0.504
+Hard,UCB1,17,1000,44.35,0.358
+Hard,UCB1,18,1000,28.9,0.572
+Hard,UCB1,19,1000,32.05,0.593
+Hard,Thompson Sampling,0,1000,27.25,0.528
+Hard,Thompson Sampling,1,1000,20.85,0.742
+Hard,Thompson Sampling,2,1000,6.05,0.922
+Hard,Thompson Sampling,3,1000,21.3,0.616
+Hard,Thompson Sampling,4,1000,6.9,0.926
+Hard,Thompson Sampling,5,1000,45.2,0.343
+Hard,Thompson Sampling,6,1000,26.65,0.703
+Hard,Thompson Sampling,7,1000,12.95,0.857
+Hard,Thompson Sampling,8,1000,11.0,0.856
+Hard,Thompson Sampling,9,1000,9.0,0.871
+Hard,Thompson Sampling,10,1000,13.5,0.81
+Hard,Thompson Sampling,11,1000,20.65,0.664
+Hard,Thompson Sampling,12,1000,11.65,0.798
+Hard,Thompson Sampling,13,1000,15.7,0.695
+Hard,Thompson Sampling,14,1000,13.5,0.819
+Hard,Thompson Sampling,15,1000,5.65,0.913
+Hard,Thompson Sampling,16,1000,43.75,0.134
+Hard,Thompson Sampling,17,1000,15.05,0.741
+Hard,Thompson Sampling,18,1000,20.5,0.743
+Hard,Thompson Sampling,19,1000,18.95,0.665
